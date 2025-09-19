@@ -1,0 +1,187 @@
+.boardsDetails {
+    padding: 30px 120px 20px 120px;
+}
+
+.boardsInfoContainer {
+    display: flex;
+    justify-content: center;
+}
+
+.boardsDetailsInfo {
+    text-align: center;
+    margin-bottom: 20px;
+    max-width: 720px;
+    height: 100%;
+    padding: 0 20px;
+    h2 {
+        font-size: 32px;
+        line-height: 36px;
+        margin-bottom: 17px;
+        font-weight: 500; /* Увеличен вес для большей выразительности */
+        color: #000000;
+    }
+    p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 20px; /* Уменьшен для более компактного вида */
+        margin-bottom: 18px; /* Уменьшен для пропорциональности */
+        color: #000000;
+    }
+    .lineContainer {
+        display: flex;
+        justify-content: center;
+    }
+    .textLine {
+        width: 70px;
+        border: 2px solid #CFCFCF;
+    }
+}
+
+.boardsPicturesContainer {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.boardsPicture {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    img {
+        width: 100%;
+        transition: filter .3s ease;
+    }
+    &:hover {
+        img {
+            filter: brightness(70%);
+        }
+    }
+}
+
+.pictureDetails {
+    margin-top: 16px;
+    position: absolute;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    h3 {
+        font-weight: 400;
+        font-size: 25px;
+        line-height: 30px;
+    }
+    p {
+        font-size: 18px;
+        line-height: 24px;
+    }
+}
+
+.ligthningPicture {
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width: 1200px) {
+    .boardsDetails {
+        padding: 40px 60px;
+    }
+    .boardsDetailsInfo {
+        h2 {
+            font-size: 30px;
+            line-height: 32px;
+            margin-bottom: 15px;
+            font-weight: 400;
+        }
+        p {
+            font-size: 14px; /* Уменьшено сильнее */
+            line-height: 18px; /* Адаптировано */
+            margin-bottom: 16px;
+        }
+    }
+    .pictureDetails {
+        gap: 12px;
+        h3 {
+            font-size: 28px;
+            line-height: 30px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 20px;
+        }
+    }
+}
+
+@media (max-width: 991px) {
+    .boardsDetails {
+        padding: 30px 40px;
+    }
+    .boardsDetailsInfo {
+        h2 {
+            font-size: 24px;
+            line-height: 28px;
+            margin-bottom: 13px;
+            font-weight: 500;
+        }
+        p {
+            font-size: 14px; /* Уменьшено сильнее */
+            line-height: 16px;
+            margin-bottom: 14px;
+        }
+    }
+    .boardsPicture {
+        img {
+            width: 380px;
+            height: 380px;
+        }
+    }
+    .pictureDetails {
+        gap: 10px;
+        h3 {
+            font-size: 24px;
+            line-height: 20px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 16px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .boardsDetails {
+        padding: 15px 20px 10px 20px;
+    }
+    .boardsDetailsInfo {
+        h2 {
+            font-size: 22px;
+            line-height: 26px;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        p {
+            font-size: 16px; /* Ещё сильнее уменьшено */
+            line-height: 18px; /* Уменьшено для компактности */
+            margin-bottom: 12px;
+        }
+    }
+    .boardsPicture {
+        img {
+            width: 350px;
+            height: 350px;
+        }
+    }
+    .pictureDetails {
+        gap: 8px;
+        h3 {
+            font-size: 20px;
+            line-height: 18px;
+        }
+        p {
+            font-size: 12px;
+            line-height: 14px;
+        }
+    }
+}

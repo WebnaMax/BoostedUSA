@@ -1,0 +1,38 @@
+.aboutUs {
+    padding: 20px 15px 20px 36px;
+    background-color: rgba(0, 0, 0, 1);
+    color: white;
+}
+.aboutUsContainer {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.aboutUsContainerItem {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.itemImage {
+    img {
+        margin-bottom: 5px;
+    }
+}
+.itemText {
+    padding: 0 10px;
+    h2 {
+        margin-bottom: 25px;
+        font-size: 31px;
+        font-weight: 700;
+        line-height: 36px;
+    }
+    p {
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 23px;
+        text-align: center;
+        max-width: 280px;
+    }
+}

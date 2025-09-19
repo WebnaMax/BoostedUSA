@@ -1,0 +1,53 @@
+.carousel-wrapper {
+    overflow: visible;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    overflow: hidden;
+    margin-top: 42px;
+}
+
+.carousel-cell {
+    width: 186px;
+    margin-right: 20px;
+    text-align: center;
+}
+
+.carousel-cell img {
+    width: 100%;
+    height: auto;
+}
+
+.title {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 18px;
+    margin-top: 12px;
+    color: rgba(255, 74, 50, 1);
+    font-weight: bold;
+}
+
+.price {
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 400;
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+}
+.priceList {
+    display: flex;
+    gap: 5px;
+}
+.priceNew {
+    color: rgba(55, 55, 55, 1);
+}
+
+.priceOld {
+    color: rgba(255, 33, 33, 1);
+    text-decoration: line-through;
+}
+.soldOut {
+    color: rgba(0, 0, 0, 0.3);
+    font-size: 15px;
+}

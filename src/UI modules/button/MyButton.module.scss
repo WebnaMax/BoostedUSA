@@ -1,0 +1,16 @@
+.myBtn {
+    background-color: rgba(255, 74, 50, 1);
+    color: white;
+    font-size: 15px;
+    line-height: 22.5px;
+    font-weight: 400;
+    padding: 5px 0;
+    border-radius: 35px;
+    border: none;
+    width: 201px;
+    cursor: pointer;
+    transition: .3s all ease-in-out;
+    &:hover {
+        background-color: dimgrey;
+    }
+}

@@ -1,0 +1,15 @@
+.container {
+    padding: 48px 140px 55px 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detailsVideoContainer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}

@@ -1,0 +1,85 @@
+.header {
+    overflow: hidden;
+}
+
+.lineBlack {
+    background-color: black;
+    color: white;
+    height: 29px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lineText {
+    font-size: 12px;
+    line-height: 15px;
+    letter-spacing: 2px;
+    font-weight: 400;
+}
+.cartIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.headerContainer {
+    display: flex;
+    padding: 0 60px;
+    justify-content: space-between;
+    height: 66px;
+    align-items: center;
+    overflow: hidden;
+    .headerNavigation {
+        ul {
+            display: flex;
+            gap: 22px;
+        }
+        li {
+            list-style-type: none;
+        }
+        a {
+            font-size: 14px;
+            line-height: 21px;
+            text-transform: uppercase;
+            color: rgba(0, 0, 0, 1);
+            text-decoration: none;
+            transition: color .3s ease;
+
+            &:hover {
+                color: rgba(255, 74, 50, 1);
+            }
+        }
+    }
+    .headerIcons {
+        display: flex;
+        gap: 10px;
+    }
+}
+
+.cartIcon {
+    cursor: pointer;
+}
+
+@media screen and (max-width: 1200px) {
+    .headerNavigation {
+        a {
+            font-size: 16px;
+        }
+    }
+    .headerContainer {
+        padding: 0 40px;
+    }
+    .lineText {
+        font-size: 14px;
+    }
+}
+@media screen and (max-width: 991px) {
+    .headerContainer {
+        padding: 0 20px;
+        .headerNavigation {
+            ul {
+                gap: 16px;
+                display: none;
+            }
+        }
+    }   
+}
