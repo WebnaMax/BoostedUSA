@@ -22,7 +22,7 @@ Features ✨
 Getting Started 🚴‍♂️
 
 Clone the repository:
-bashgit clone https://github.com/yourusername/boostedusa.git
+bashgit clone https://github.com/WebnaMax/BoostedUSA.git
 
 Install dependencies:
 bashnpm install
@@ -60,7 +60,7 @@ Sass: Для модульных, удобных и стильных стилей
 Начало работы 🚴‍♂️
 
 Клонируйте репозиторий:
-bashgit clone https://github.com/yourusername/boostedusa.git
+bashgit clone https://github.com/WebnaMax/BoostedUSA.git
 
 Установите зависимости:
 bashnpm install
