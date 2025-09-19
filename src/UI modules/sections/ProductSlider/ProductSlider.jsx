@@ -2,34 +2,40 @@ import React, { useRef, useEffect } from 'react';
 import Flickity from 'flickity';
 import 'flickity/css/flickity.css';
 import './ProductSlider.css';
-import imagesLoaded from 'flickity-imagesloaded';
 
 const ProductSlider = ({ products }) => {
     const carouselRef = useRef(null);
     const flickityInstance = useRef(null);
 
     useEffect(() => {
-        // Регистрация imagesLoaded для Flickity (один раз)
-        imagesLoaded(Flickity);
-
         if (carouselRef.current && products.length > 0) {
-            // Инициализация Flickity с опцией imagesLoaded
-            flickityInstance.current = new Flickity(carouselRef.current, {
-                cellAlign: 'left',
-                contain: true,
-                wrapAround: true,
-                pageDots: false,
-                imagesLoaded: true, // Ждём загрузки изображений
-                lazyLoad: 1,       // Ленивая загрузка (опционально, если изображения большие)
-            });
+            if (!flickityInstance.current) {
+                flickityInstance.current = new Flickity(carouselRef.current, {
+                    cellAlign: 'left',
+                    contain: true,
+                    wrapAround: true,
+                    pageDots: false,
+                    // Убрали imagesLoaded, добавим обработку вручную
+                });
 
-            // Обработчик для ресайза (если нужно дополнительно)
+                // Ждём загрузки изображений вручную
+                const images = carouselRef.current.querySelectorAll('img');
+                if (images.length) {
+                    const imageLoad = () => {
+                        flickityInstance.current?.resize(); // Пересчитываем после загрузки
+                    };
+                    images.forEach(img => {
+                        if (img.complete) imageLoad();
+                        else img.addEventListener('load', imageLoad);
+                    });
+                }
+            }
+
             const handleResize = () => {
                 flickityInstance.current?.resize();
             };
             window.addEventListener('resize', handleResize);
 
-            // Очистка при размонтировании
             return () => {
                 window.removeEventListener('resize', handleResize);
                 if (flickityInstance.current) {
@@ -37,7 +43,11 @@ const ProductSlider = ({ products }) => {
                 }
             };
         }
-    }, [products]); // Пересоздаём только при изменении products
+    }, [products]);
+
+    if (!products || products.length === 0) {
+        return null;
+    }
 
     return (
         <div className="carousel-wrapper">
